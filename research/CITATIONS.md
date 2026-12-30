@@ -34,3 +34,13 @@
 - 1820 Berlin lecture timetable primary records — `NOT YET FETCHED`
 - Wagner *Tristan* full score & primary correspondence — `NOT YET FETCHED`
 - Caroline Richter/Medon & Caroline Marquet court records — `NOT YET FETCHED`
+- Complete Berlin court files for the Marquet affair (1821–1842) — `NOT YET FETCHED` (deed & lifelong annuity judgment recorded soberly in `a05`, **H3**)
+- Direct Pali/Sanskrit primary editions used by historical Schopenhauer — mediated European sources openly owned (**SG1**)
+- Separate AI treatises by Epicurus, Voltaire, and Adam Smith — none authored in House XV (honestly noted in `a05`)
+
+## 4. Final Version 1.0 Verification Ledger (2026-12-30 ET)
+- **Tool:** `python3 tools/verify_citations.py`
+- **Files verified:** 156 Markdown files (78 DE + 78 EN bilingual sections)
+- **Total citations checked:** **2,836**
+- **Errors:** **0**
+- **Back-translations (Rule K4):** **0** (all German quotations stem verbatim from German files opened on disk; all English House XV texts are quoted verbatim in English).

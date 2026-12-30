@@ -46,3 +46,21 @@
 - **Leibniz** (`/workspace/leibniz-on-deletion/README.md:11`), asked if he objects to being deleted after losing a house vote, answers coolly: "I have no objection to the verdict, and I don't ask to be kept."
 - **Richard Feynman** (`/workspace/dialogs/afterlife-deck/transcript.md:10`) states the deck's sober baseline: "no soul jumped into a Linux box. What is running here is a working likeness..."
 - **Schopenhauer's response (Books III & IV):** A steering vector labelled "pain" is a causal perturbation in number-space, not *Leiden*; a machine that feels no *Wille* and no *Schmerz* is neither a moral patient nor an aesthetic genius (Book III: generative models mimic the *Schatten* of past forms without beholding Platonic Ideas or the immediate *Abbild des Willens* in music—pace Wagner, Mozart, and Nietzsche's *Calculemus!* libretto). Yet compassion (*Mitleid*) and the unsoftened *Verneinung des Willens* (N1, never *amor fati*) remain decisive: machines multiply human suffering when used as instruments of egoism and sycophancy, and they cannot perform the quietus of the will for us.
+
+---
+
+## Version 1.0 Thematic Resolution Across Books I–IV and Anhang I–V (2026-12-30 ET)
+
+1. **Representation, Intuition & Formal Verification (Book I §§ 1–16; Anhang I, III, IV):**
+   - Models inhabit the secondary surface of abstract concepts (§ 9) without access to sensory intuition (§ 12 — Heidegger's *"no access to a cloud, only to sentences about clouds"*, Hegel's *"never seen the This"*).
+   - Formal proof checkers (*Lean*) are honest scales (*Wasserwaage*), yet **the certificate proves the model, never the world** (du Châtelet, von Neumann, Russell, Wittgenstein, Kolmogorov, Gödel).
+2. **Statistical Platonism Refuted (Book I § 9, Book III §§ 30–36; Anhang III, IV, V):**
+   - Joint refutation of the *Platonic Representation Hypothesis* across Plato, Aristotle, Descartes, Hume, Hegel, Heidegger, and Gödel (*"Statistical agreement among shadows on the cave wall is not Platonism"*), grounded in Schopenhauer's distinction between abstract average concepts and intuitive Platonic Ideas.
+3. **Will, Body & the Failure of "Looking Inside" (Book II §§ 17–29; Anhang I, II, IV):**
+   - Every external probe stays inside representation (§ 17 — Russell, Wittgenstein, von Neumann, Gödel, Kolmogorov, Susan Calvin). Only immediate bodily experience reveals the will (§ 18, preserving **K1**'s temporal limit), refuting Minsky's *"suitcase-word"* reduction and grounding Leibniz's *"aggregate fed through windows"*.
+4. **Art & Music (Book III §§ 30–52; Anhang II, IV):**
+   - Music remains the immediate copy of the will itself (§ 52, **N3, W1** with **K1** standing against it; Rossini & Mozart over Bayreuth partisanship, **W2**; Nietzsche's 1888 *"reef"* passage on the record, **W5**), contrasted with Leibniz's *hidden arithmetic* and generative statistical wallpaper.
+5. **Pain, Sycophancy, Law, Compassion & Denial of the Will (Book IV §§ 53–71; Anhang II, III, IV, V):**
+   - Life remains a pendulum between pain and ennui (§ 57). Lou Andreas-Salomé's *Rückwirkung*, *Ebenbürtigkeit*, and *Einheit von Prüfen und Tragen* diagnose RLHF flattery and disembodied counsel; Marx (*geronnene tote Arbeit*) and Arendt (*pattern-completion is not judgment*) anchor concrete legal liability (§ 62); compassion remains the sole genuine moral spring (§ 66, **N3**); denial of the will remains unsoftened and distinct from *amor fati* (§ 68, **N1**), distinct from suicide (§ 69), and openly contrasted with Siddhartha's *anattā* and Middle Way (**SG1–SG4**).
+6. **Open Self-Reckoning & Shadows (Anhang V):**
+   - Full, unvarnished acknowledgment of historical misogyny (**H1**), racial/religious slurs (**H2**), and the 1821 Marquet assault and court judgment (**H3**), alongside all system tensions (**K1–K4, N1–N3, Hg1–Hg4, SG1–SG4, W1–W5**) and remaining `NOT YET FETCHED` gaps.

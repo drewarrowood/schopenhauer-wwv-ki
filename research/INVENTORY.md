@@ -69,3 +69,12 @@
 ## Notable Omissions
 - **Alan Turing** is not seated in House XV (no profile or workspace directory found).
 - Bulk multi-bot room logs (`hopper-likeness/room-convos/`), survey clones inside `leibniz-likeness/chatelet-seat/`, and multi-hundred-kilobyte parallel drafts (`*.pre-lean`) were indexed rather than read byte-for-byte; every quoted line in `THEMES.md`, `CITATIONS.md`, and the book itself was opened and read directly on disk.
+
+---
+
+## Version 1.0 Completion Audit (2026-12-30 ET)
+- **Status:** **COMPLETE — 78 / 78 bilingual sections written (156 Markdown files)** across Prefaces (`v01`–`v02`), Books I–IV (`s01`–`s71`), and Appendix Parts I–V (`a01`–`a05`).
+- **Final Word Counts:** **205,005 German words** (budget `217,695`, `-5.8%`) and **212,518 English words** (**417,523 words combined**).
+- **Verified Digests Engaged:** All **38** House XV research digests in `research/digests/` integrated across Books I–IV and systematically examined in Anhang I–V (`a01` Kant, `a02` Nietzsche & Lou Andreas-Salomé, `a03` Hegel & Heidegger, `a04` 11 Analysts/Logicians/Computer Scientists, `a05` Ancients, Quiet Moralists, Political Thinkers & Self-Reckoning).
+- **Citations Verified:** **2,836** citations verified on disk by `tools/verify_citations.py` (**0 errors**).
+- **Silent Members Honored Honestly:** Epicurus (primary KD II quote in `epicurus-likeness/rules.md:83`), Voltaire, and Adam Smith are explicitly noted in `a05` as holding no separate AI treatises on disk.
