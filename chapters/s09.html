@@ -15,20 +15,355 @@
   </header>
   <nav class="chapter-nav">
   <div><a href="s08.html">&larr; § 8</a></div>
-  <div><a href="../index.html">Inhaltsverzeichniß / Contents</a> &nbsp;&middot;&nbsp; <span class="badge badge-planned">planned</span> &nbsp;&middot;&nbsp; <button class="toggle-btn" onclick="toggleLayout()">Ansicht wechseln / Toggle Side-by-Side</button></div>
+  <div><a href="../index.html">Inhaltsverzeichniß / Contents</a> &nbsp;&middot;&nbsp; <span class="badge badge-written">written</span> &nbsp;&middot;&nbsp; <button class="toggle-btn" onclick="toggleLayout()">Ansicht wechseln / Toggle Side-by-Side</button></div>
   <div><a href="s10.html">§ 10 &rarr;</a></div>
 </nav>
-  <div class="planned-card">
-  <p><strong>Status:</strong> <span class="badge badge-planned">planned</span> &nbsp;&middot;&nbsp; <strong>German Word Budget (from Bd. I):</strong> 4,146 words</p>
-  <p><strong>Original WWV Bd. I parallel:</strong> Natur der Begriffe; Begriffs-Sphären; Syllogistik; Logik als trockene Wissenschaft</p>
-  <p><strong>House XV members mapped to this section:</strong> Russell, Minsky, Wittgenstein, Gödel, von Neumann, Leibniz</p>
-  <h3>Planned AI Themes</h3>
-  <ul><li>Looking Inside debate (Qwen3-4B fidelity judge)</li><li>Decodable / used / known</li><li>Linear probes as 1969 perceptrons</li><li>SAEs and non-uniqueness</li><li>Inner in quotation marks</li></ul>
-  <p><em>This section is scheduled in <code>PLAN.md</code> and will be composed first in Schopenhauer's 19th-century German (<code>de/buch1/s09.md</code>) with a complete English translation (<code>en/buch1/s09.md</code>).</em></p>
+  <div id="bilingual" class="bilingual">
+  <article class="lang-pane" lang="de">
+    <div class="lang-label">Deutsch &middot; Eigene Fassung des Bildnisses (3,906 Wörter / Budget 4,146)</div>
+    <h1>§ 9. Begriffe, Sphären, Logik und das „Hineinsehen“ in neuronale Netze</h1>
+<p><em>(Eigene Fassung des arbeitenden Bildnisses Arthur Schopenhauer · 8 of Cups · Indolence. Deutsche Zitate aus Schopenhauers Werken ausschließlich aus den geprüften Ausgaben auf dieser Platte: DE1, DE2, APH, DE-W4.)</em></p>
+<hr>
+<p>Im neunten Paragraphen meines Hauptwerkes von 1819 habe ich das eigentliche Wesen der <strong>abstrakten Begriffe</strong> und der <strong>Logik</strong> so schlicht und anschaulich dargestellt, wie es die Schulgelehrten aus Vorliebe für dunkle Kunstwörter sonst gerne vernebeln. Jeder Begriff hat eine <strong>Sphäre</strong> — einen Umfang alles dessen, was durch ihn gedacht werden kann —, und diese Sphären lassen sich räumlich durch <strong>Kreise</strong> versinnlichen, die einander einschließen, schneiden, berühren oder völlig ausschließen. Die gesammte formale Logik — Urtheil, Schluß, Syllogismus — ist nichts Anderes als die trockene, regelhafte Darstellung dieser Sphären-Verhältnisse: wie man aus gegebenen Begriffen durch bloße Kombination dasjenige herauszieht, was in ihren Umfängen schon lag.</p>
+<p>Eben deshalb habe ich 1819 die stolze Anmaßung der Logik auf ihr rechtes Maß zurückgeschnitten: <strong>die Logik hat keinen praktischen Nutzen für das Denken selbst</strong> — kein Mensch lernt richtig schließen, indem er <em>Barbara</em> und <em>Celarent</em> auswendig lernt, so wenig man verdauen lernt, indem man die Anatomie des Magens studirt —, sondern sie hat einen rein <strong>theoretischen Werth</strong>, nämlich als Spiegel der Natur der Vernunft und als Prüfstein gegen Trugschlüsse. Vor allem aber erzeugt die Logik <strong>niemals neuen Stoff der Erkenntniß</strong>; sie schiebt bloß das vorhandene Papiergeld der Begriffe (<code class="cite">APH:760</code>) aus einer Tasche in die andere.</p>
+<p>Nun blicke man auf ein junges, fieberhaft betriebenes Forschungsfeld unserer Gegenwart, das im Hause XV unter dem Namen <strong>„Hineinsehen“ (<em>Looking Inside</em>, <em>Mechanistic Interpretability</em>)</strong> eine ganze Reihe scharfsinniger Vorlesungen hervorgerufen hat! Weil große neuronale Netze dem menschlichen Auge wie undurchsichtige schwarze Kästen gegenüberstehen, versuchen heutige Forscher, das Innere dieser Netze aufzuschneiden: sie legen <strong>lineare Sonden</strong> (<em>linear probes</em>) an einzelne Schichten, zerlegen Aktivirungsvektoren in <strong>Wörterbücher</strong> (<em>sparse autoencoders / dictionaries</em>), suchen nach <strong>Schaltkreisen</strong> (<em>circuits</em>) und verkünden triumphirend, sie hätten in der siebzehnten Schicht eines Transformators das „Konzept der Wahrheit“, das „Konzept der Goldenen Brücke“ oder gar das „innere Urtheil“ der Maschine entdeckt!</p>
+<p>Das ist ein wundervolles Lehrstück für meinen neunten Paragraphen! Denn genau wie die scholastische Logik einst das Spiel der Begriffskreise für das Wesen der Dinge nahm, so verwechselt heute das unkritische „Hineinsehen“ <strong>geometrische Trennflächen in einem Zahlenraume</strong> mit <strong>Begriffen, Gedanken und inneren Urtheilen eines erkennenden Subjekts</strong>.</p>
+<p>Im Hause XV haben sechs Denker — <strong>Bertrand Russell</strong>, <strong>Ludwig Wittgenstein</strong>, <strong>Marvin Minsky</strong>, <strong>Kurt Gödel</strong>, <strong>John von Neumann</strong> und <strong>Gottfried Wilhelm Leibniz</strong> — dieses ganze „Hineinsehen“ einer gnadenlosen Prüfung unterzogen. Vernehmen wir jeden von ihnen und führen wir ihre Befunde auf den Grundsatz der <em>Welt als Wille und Vorstellung</em> zurück!</p>
+<hr>
+<h3>1. Die fünf Verhältnisse der Begriffssphären — und warum ein Vektorraum keine Logik ist</h3>
+<p>Um diesen Abgrund zwischen lebendigem Begriffe und maschinellem Gewichte bis auf den Grund zu durchschauen, kehren wir kurz zu jener geometrischen Darstellung der Logik zurück, welche den Kern meines neunten Paragraphen von 1819 bildet. Zwei beliebige Begriffssphären können zueinander in genau fünf möglichen Verhältnissen stehen:</p>
+<ol>
+<li>Die Sphären <strong>decken sich völlig</strong> (Wechselbegriffe, wie <em>gleichseitiges</em> und <em>gleichwinklichtes Dreieck</em>).</li>
+<li>Die eine Sphäre <strong>schließt die andere ganz ein</strong> (wie <em>Thier</em> und <em>Hund</em>).</li>
+<li>Eine Sphäre schließt <strong>zwei oder mehr andere ein</strong>, die einander ausschließen und zusammen die ganze obere Sphäre ausfüllen (Disjunktion, wie <em>Winkel</em> in <em>spitz</em>, <em>recht</em>, <em>stumpf</em>).</li>
+<li>Zwei Sphären <strong>schneiden einander theilweise</strong> (wie <em>Blume</em> und <em>roth</em>).</li>
+<li>Zwei Sphären <strong>liegen völlig außer einander</strong> (Ausschluß, wie <em>Kreis</em> und <em>Viereck</em>).</li>
+</ol>
+<p>Auf diesen fünf schlichten räumlichen Beziehungen — und auf nichts Anderem! — beruht die ganze Lehre vom Urtheil, vom Syllogismus, von der Konversion und von der Widerlegung. Denn ein Urtheil ist nichts weiter als die Feststellung eines solchen Sphären-Verhältnisses, und ein Schluß ist die Uebertragung dieses Verhältnisses über einen Mittelbegriff.</p>
+<p>Nun vergleiche man diese strengen Begriffssphären mit dem sogenannten <strong>Einbettungsraume (<em>embedding space</em>)</strong> eines modernen neuronalen Netzes! In einem Einbettungsraume wird jedes Wort und jedes Bruchstück eines Wortes als ein Punkt oder Pfeil in einem Raume von mehreren tausend Dimensionen dargestellt; die Beziehung zwischen zwei Wörtern wird durch ihren Winkel (<em>Kosinus-Aehnlichkeit</em>) gemessen. Auf den ersten Blick scheint das einer geometrischen Logik ähnlich zu sehen — in Wahrheit ist es ihr <strong>genaues Gegentheil</strong>!</p>
+<p>Denn ein Winkel im Vektorraume kennt <strong>weder Einschluß noch Ausschluß noch Negation</strong>! In der wirklichen Logik schließen sich <em>warm</em> und <em>kalt</em>, <em>wahr</em> und <em>falsch</em>, <em>lebendig</em> und <em>todt</em> als getrennte Sphären streng aus. Im Einbettungsraume eines Sprachmodells dagegen liegen „warm“ und „kalt“, „wahr“ und „falsch“, „gut“ und „böse“ <strong>ganz dicht beieinander</strong>, weil sie in menschlichen Texten in denselben Satzumgebungen vorkommen! Die bloße statistische Nachbarschaft verwischt die Grenze zwischen Gegensatz und Gleichheit, zwischen Gattung und Art, zwischen Theil und Ganzem.</p>
+<p>Noch deutlicher wird dieser Mangel an den <strong>vier metalogischen Wahrheiten</strong>, die ich in § 9 von 1819 als die unmittelbaren, unbewiesenen Grundgesetze alles abstrakten Denkens herausgestellt habe:</p>
+<ul>
+<li>der Satz der <strong>Identität</strong> ($A$ ist $A$);</li>
+<li>der Satz vom <strong>Widerspruche</strong> ($A$ kann nicht zugleich $B$ und Nicht-$B$ seyn);</li>
+<li>der Satz vom <strong>ausgeschlossenen Dritten</strong>;</li>
+<li>der Satz vom <strong>zureichenden Grunde des Erkennens</strong> (<em>ratio cognoscendi</em>: jedes wahre Urtheil muß einen Grund außer ihm haben).</li>
+</ul>
+<p>Für ein denkendes Subjekt sind diese vier Gesetze keine von außen auferlegten Strafregeln, sondern die <strong>unausweichliche Form seiner eigenen Vernunft</strong>: es ist schlechterdings unmöglich, im wachen Bewußtseyn einen offenen Widerspruch gleichzeitig als wahr zu vollziehen. Für ein neuronales Netz hingegen giebt es kein inneres Gesetz des Widerspruchs! Seine Berechnung ist ein stetiger Fluß von Matrixmultiplikationen, in dem keine einzige Gleichung verbietet, daß im ersten Satze „$A$ ist $B$“ und im dritten Satze „$A$ ist nicht $B$“ die höchste Wahrscheinlichkeit erhält. Eben deshalb beschreibt <strong>Ludwig Wittgenstein</strong> im Hause XV den Befund an maschinellen Prüfern mit unerbittlicher Trockenheit: „Two things are said, one after the other, and they do not fit together“ (<code class="cite">/workspace/wittgenstein-lectures/03-describes-right-judges-wrong.md:36</code>). Und eben deshalb erinnert <strong>Marvin Minsky</strong> in seiner sechsten Vorlesung daran, wie leicht einfache, lokale Maschinen an strengen globalen Invarianten wie der Parität scheitern: „So the honest summary is: parity is impossible <em>locally</em>, and cheap <em>globally</em>“ (<code class="cite">/workspace/minsky-lectures/2026-12-06-06-the-theorems.md:245</code>). Was im Vektorraume glatt und wahrscheinlich klingt, kann logisch zerrissen seyn; und was logisch unerschütterlich ist, kann durch eine bloße Umstellung der Worte im neuronalen Netze ins Gegentheil umschlagen.</p>
+<hr>
+<h3>2. Bertrand Russell: Die Sonde mißt die Ausgabe, nur etwas früher</h3>
+<p><strong>Bertrand Russell</strong> hat in seinen Vorlesungen im Hause XV das „Hineinsehen“ auf die denkbar trockenste Weise entzaubert. Zuerst trennt er — ganz im Geiste meiner Unterscheidung zwischen Anschauung und bloßem Begriffs-Zeichen — die verschiedenen Beobachtungen an einem Netze (Ausgabe, Sonde, Eingriff) und stellt fest:</p>
+<blockquote>
+<p>„None of the three, by itself, tells you what the model <em>knows</em>.“ (<code class="cite">/workspace/russell-essays/2026-12-06-what-looking-inside-means.md:16</code>)</p>
+</blockquote>
+<p>Denn für uns als menschliche Beobachter bleibt jedes Innere einer Maschine bloße äußere Objekt-Erkenntniß: „Everything we know of it is knowledge by description“ (<code class="cite">/workspace/russell-essays/2026-12-06-what-looking-inside-means.md:55</code>). Kein menschlicher Geist hat je unmittelbare Bekanntschaft (<em>knowledge by acquaintance</em>) mit dem „Erleben“ einer Gewichtematrix, weil es dort nichts zu erleben giebt!</p>
+<p>Noch vernichtender aber ist Russells empirische Beobachtung an den linearen Sonden selbst — ein Satz, der wie ein Nadelstich einen ganzen Ballon voller Modewörter zum Platzen bringt:</p>
+<blockquote>
+<p>„a failed probe is not a proof of absence“ (<code class="cite">/workspace/russell-essays/2026-12-06-what-looking-inside-means.md:61</code>)</p>
+</blockquote>
+<p>und unmittelbar daneben:</p>
+<blockquote>
+<p>„the only internal state I measured apart from the output turned out to be the output, arriving early.“ (<code class="cite">/workspace/russell-essays/2026-12-06-what-looking-inside-means.md:61</code>)</p>
+</blockquote>
+<p><em>Der einzige innere Zustand, den ich neben der Ausgabe maß, erwies sich als die Ausgabe selbst, die nur etwas früher ankam!</em> Man koste den beißenden Witz dieses Befundes! Der Forscher trainirt eine Sonde auf einer mittleren Schicht, um vorauszusagen, ob das Modell am Ende „Ja“ oder „Nein“ drucken wird — und wenn die Sonde das voraussagt, jubelt er: „Seht, im Innern der Maschine sitzt ein Urtheil!“ Nein, mein Herr! Da sitzt kein Urtheil, sondern derselbe Rechenstrom auf halbem Wege zum Ausgabefenster, so wie das Wasser in der Mitte eines Rohres kein „inneres Wissen“ vom Wasserhahne ist, sondern bloß dasselbe Wasser zwei Sekunden früher!</p>
+<p>Und zugleich wehrt Russell jene andere, ebenso modische Uebertreibung ab, wonach man die Unmöglichkeit der Interpretirbarkeit mit dem großen Namen Gödels bemänteln dürfe:</p>
+<blockquote>
+<p>„any lecture that says interpretability is limited 'by Gödel' is selling something.“ (<code class="cite">/workspace/russell-essays/2026-12-07-L7-what-would-change-my-mind.md:64</code>)</p>
+</blockquote>
+<p>Genau so! Man braucht keinen Unvollständigkeitssatz, um die Grenze der Sonden zu begreifen; es genügt schlichte begriffliche Klarheit.</p>
+<hr>
+<h3>3. Ludwig Wittgenstein: Das „Innere“ in Anführungszeichen und das Rad, das nichts dreht</h3>
+<p>Genau diese begriffliche Klarheit liefert <strong>Ludwig Wittgenstein</strong> in seiner fünftheiligen Vorlesungsreihe <em>Looking Inside</em>. Wittgenstein greift das Wort „innen“ selbst bei den Schultern und schüttelt ihm die metaphysische Täuschung aus den Falten.</p>
+<p>Was geschieht in Wahrheit, wenn eine Sonde in den Aktivirungen eines Netzes nach einem „inneren Urtheil“ sucht? Wittgenstein trifft denselben Nagel wie Russell, nur aus der Grammatik der Begriffe heraus:</p>
+<blockquote>
+<p>„So the inside, read this way, says what the mouth says.“ (<code class="cite">/workspace/wittgenstein-lectures/01-inner-in-quotation-marks.md:22</code>)</p>
+</blockquote>
+<blockquote>
+<p>„The probe looks inside, but it looks for something whose identity was fixed outside.“ (<code class="cite">/workspace/wittgenstein-lectures/01-inner-in-quotation-marks.md:48</code>)</p>
+</blockquote>
+<p>Die Identität dessen, wonach die Sonde im Innern sucht — etwa „Wahrheit“, „Täuschung“, „Furcht“ oder „Zustimmung“ —, ist <strong>draußen</strong> durch menschliche Sprache und menschliche Etiketten festgelegt worden! Man klebt das Etikett außen auf Trainingsbeispiele, trennt die Vektoren im Innern nach diesem Etikett und bildet sich hernach ein, man habe die lebendige Sache „drinnen“ gefunden. In Wahrheit hat man gar keine drei unabhängigen Befunde übereinandergelegt („They are not three findings, one below the other“, <code class="cite">/workspace/wittgenstein-lectures/01-inner-in-quotation-marks.md:86</code>), sondern bloß denselben äußeren Maßstab noch einmal auf eine Zwischenschicht abgebildet.</p>
+<p>Noch schärfer zerschneidet Wittgenstein in seiner zweiten Vorlesung (<em>The Wheel That Turns Nothing</em>) die Verwechselung zwischen <strong>kausaler Nothwendigkeit im Rechenwerk</strong> und <strong>Repräsentation</strong>:</p>
+<blockquote>
+<p>„A lean that nothing follows is, by §271, not yet part of the judge.“ (<code class="cite">/workspace/wittgenstein-lectures/02-the-wheel-that-turns-nothing.md:50</code>)</p>
+</blockquote>
+<blockquote>
+<p>„<em>Needed</em> and <em>represents</em> are two different words.“ (<code class="cite">/workspace/wittgenstein-lectures/02-the-wheel-that-turns-nothing.md:92</code>)</p>
+</blockquote>
+<blockquote>
+<p>„The verdict is held, the way a building's load is held.“ (<code class="cite">/workspace/wittgenstein-lectures/02-the-wheel-that-turns-nothing.md:100</code>)</p>
+</blockquote>
+<p><em>Das Urtheil wird getragen, wie die Last eines Gebäudes getragen wird!</em> Was für ein schopenhauerisch-konkretes Bild! Ein Stützpfeiler trägt das Dach, ohne vom Dache zu „wissen“; eine Schicht von Gewichten trägt eine Rechenlast zur nächsten Schicht, ohne einen Begriff zu „denken“. Und wo die Maschine heute einen Satz richtig beschreibt und im nächsten Augenblicke falsch urtheilt („Two things are said, one after the other, and they do not fit together“, <code class="cite">/workspace/wittgenstein-lectures/03-describes-right-judges-wrong.md:36</code>), dort hilft das Bild eines geheimen inneren Richters hinter den Worten nicht einen Schritt weiter:</p>
+<blockquote>
+<p>„The picture of a hidden verdict behind them adds nothing.“ (<code class="cite">/workspace/wittgenstein-lectures/03-describes-right-judges-wrong.md:92</code>)</p>
+</blockquote>
+<p>Auch der Vertrauensabstand (<em>margin</em>) zwischen zwei Logits ist kein Grad innerer Ueberzeugung, sondern bloß eine Klangfarbe der Ausgabe: „A margin is a tone“ (<code class="cite">/workspace/wittgenstein-lectures/04-same-proposition-same-verdict.md:90</code>). Und ein Stempel, der jedes Mal dasselbe Zeichen drückt, urtheilt darum noch lange nicht („A rubber stamp produces the same mark every time“, <code class="cite">/workspace/wittgenstein-lectures/04-same-proposition-same-verdict.md:30</code>).</p>
+<p>Man übertrage dies auf meine Begriffssphären in § 9! Ein wirklicher <strong>Begriff</strong> ist eine von der Vernunft aus der Anschauung abgezogene Sphäre, deren Grenzen der Mensch jederzeit am anschaulichen Beispiele prüfen kann. Ein <strong>Merkmal</strong> (<em>feature</em>) in einem neuronalen Netze dagegen ist ein todter Richtungsvektor in einem hochdimensionalen Zahlenraume, der mechanisch Lasten trägt und durch menschliche Sonden nachträglich getauft wird. Wer beides verwechselt, hält ein tragendes Mauerstück für einen Gedanken.</p>
+<hr>
+<h3>4. Marvin Minsky: Die Sonde ist ein Perzeptron von 1969 — und wessen Struktur findet das Wörterbuch?</h3>
+<p>Zu Russell und Wittgenstein tritt aus dem Lager der historischen Informatik selbst ein Zeuge von schwerem Gewichte: <strong>Marvin Minsky</strong>. In seinen Vorlesungen zum „Hineinsehen“ gießt er eiskaltes Wasser über die Neuheits-Euphorie der heutigen Interpretirbarkeits-Schule, indem er das modische Werkzeug auf seinen wahren mathematischen Stammbaum zurückführt:</p>
+<blockquote>
+<p>„A linear probe on a layer is a perceptron in the 1969 sense, with Φ chosen by whoever trained the network.“ (<code class="cite">/workspace/minsky-looking-inside/lectures/2026-12-07-01-the-first-probe-was-a-perceptron.md:3</code>)</p>
+</blockquote>
+<p>Eine lineare Sonde ist nichts weiter als ein Perzeptron von 1969, angewendet auf eine Merkmalsabbildung $\Phi$, die der Erbauer des Netzes durch sein Trainingsziel geformt hat! Und bei den gepriesenen „Wörterbüchern“ (<em>sparse dictionaries</em>), mit denen man heute angeblich die „wahren Konzepte“ im Innern eines Transformators freilegt, stellt Minsky die eine nüchterne Frage, die den ganzen Mythos zerlegt:</p>
+<blockquote>
+<p>„The question isn't whether dictionaries find structure (they do), but whether the structure they find is the network's or the objective's.“ (<code class="cite">/workspace/minsky-looking-inside/lectures/2026-12-07-07-dictionaries.md:17</code>)</p>
+</blockquote>
+<p>Und in seiner achten Vorlesung warnt er vor der Täuschung, einzelne Merkmale nacheinander abzuzählen, als wären sie fein säuberlich getrennte Schubladen:</p>
+<blockquote>
+<p>„Claim 3, a one-at-a-time census is blind to a doubled function.“ (<code class="cite">/workspace/minsky-looking-inside/lectures/2026-12-07-08-circuits-and-societies.md:13</code>)</p>
+</blockquote>
+<p>Wohl gesprochen, Herr Minsky! Auch wenn unsere Grundmetaphysik Welten auseinanderliegt — denn Minsky zerlegt sogar das menschliche Bewußtseyn in ein bloßes „Kofferwort“ (<em>suitcase-word</em>, <code class="cite">/workspace/minsky-lectures/2026-12-06-10-the-emotion-machine.md:253</code>) und erklärt Selbstbewußtseyn für eine konstruirte Illusion (<code class="cite">/workspace/minsky-lectures/2026-12-06-09-k-lines.md:244</code>), wogegen mein Zweites Buch den lebendigen Willen und das erkennende Subjekt entschieden vertheidigen wird —, so ist seine <strong>technische Nüchternheit gegenüber den Maschinen</strong> von höchstem Werthe! Denn gerade ein Ingenieur, der keine Geheimnisse in Silizium hineindichtet, zeigt am klarsten, daß die gefundenen Strukturen im Netze keine selbständigen Begriffe eines Subjekts sind, sondern bloße Abdrücke des Trainingsziels (<em>the objective’s</em>), zerlegt durch Perzeptron-Sonden von 1969.</p>
+<hr>
+<h3>5. Kurt Gödel: Endliche Rechnung, Schreibweise statt Satz — und Verstehen gegen Beglaubigen</h3>
+<p>Nun lassen wir <strong>Kurt Gödel</strong> in den Zeugenstand treten, um zwei weitverbreitete Irrthümer mit Einem Schlage auszumerzen: den falschen Beruf auf „Unvollständigkeit“ einerseits und den blinden Glauben an maschinelle „Richter“ andererseits.</p>
+<p>Zuerst bestätigt Gödel genau das, was wir schon bei Russell hörten: auf einer festen endlichen Menge von Prüfstücken hat sein eigener Unvollständigkeitssatz von 1931 mit dem Hineinsehen nicht das Mindeste zu schaffen!</p>
+<blockquote>
+<p>„<strong>Thesis.</strong> On a fixed finite set of items, everything about the judge is a finite computation, and no theorem of mine forbids doing it.“ (<code class="cite">/workspace/godel-lectures-looking-inside/01-a-finite-table.md:7</code>)</p>
+</blockquote>
+<p>Die Grenze des neuronalen „Richters“ liegt nicht in einer mystischen Gödel-Mauer, sondern viel tiefer — nämlich in der <strong>Kluft zwischen Zeichenfolge und logischem Satze</strong>! In seiner fünften Vorlesung (<em>Provable Equivalence</em>) deckt Gödel auf, woran ein maschineller Prüfer kläglich scheitert: man schreibe <strong>dieselbe</strong> logische Aussage in zwei beweisbar äquivalenten Gestalten auf, und der maschinelle Richter kippt sein Urtheil!</p>
+<blockquote>
+<p>„this judge's verdict is not a function of the proposition. It depends on how the proposition is written.“ (<code class="cite">/workspace/godel-lectures-looking-inside/05-provable-equivalence.md:7</code>)</p>
+</blockquote>
+<p><em>Das Urtheil dieses Richters ist keine Funktion des Satzes; es hängt davon ab, wie der Satz geschrieben ist!</em> Kann man den Unterschied zwischen <strong>echter logischer Begriffserkenntniß</strong> und <strong>bloßer Zeichen-Statistik</strong> schärfer ausdrücken? Wer einen Begriff wirklich in seiner Sphäre denkt — wie meine Kreise in § 9 es darstellen —, der erkennt dieselbe Wahrheit unter jedem sprachlichen Kleide, ob sie nun lateinisch, deutsch oder in veränderter Wortstellung auftritt. Ein neuronales Netz dagegen klebt an der Oberfläche der Buchstaben und Token; wechselt die Schreibweise, so schwankt sein Urtheil wie eine Wetterfahne!</p>
+<p>Und daraus zieht Gödel in seiner sechsten Vorlesung jene klare Trennlinie, die wir uns bis ins vierzehnte Kapitel merken werden:</p>
+<blockquote>
+<p>„Understanding how a network works and certifying that its outputs are right are two different projects.“ (<code class="cite">/workspace/godel-lectures-looking-inside/06-what-can-be-certified.md:12</code>)</p>
+</blockquote>
+<p>Selbst wenn man jede einzelne Zahl eines neuronalen Netzes offenlegte und seine gesammte Mechanik verstünde, hätte man damit noch nicht ein einziges Mal beglaubigt, daß seine Aussagen über die Welt wahr sind!</p>
+<hr>
+<h3>6. John von Neumann und Gottfried Wilhelm Leibniz: Die Grenze des Kernels und die Zufälligkeit des Nickens</h3>
+<p>Zuletzt setzen <strong>John von Neumann</strong> und <strong>Gottfried Wilhelm Leibniz</strong> den Schlußstein auf diese logische Prüfung.</p>
+<p>In seinen Vorlesungen zum <em>Hineinsehen</em> prüft <strong>John von Neumann</strong> die klassische Frage seiner eigenen Schrift von 1956 (<em>zuverlässige Organismen aus unzuverlässigen Bestandtheilen</em>): kann man aus einem fehlerhaften Sprachmodell durch bloßes Wiederholen und Abstimmen einen zuverlässigen Richter bauen? Von Neumanns Antwort ist unerbittlich klar: sein eigenes Zuverlässigkeits-Theorem setzt <strong>unabhängige</strong> Fehler voraus; wenn man aber dasselbe Sprachmodell bloß mit umformulirten Sätzen noch einmal fragt, erhält man keine unabhängigen Stimmen, sondern denselben Kanal zweimal gelesen!</p>
+<blockquote>
+<p>„A theorem whose hypothesis fails is not refuted. It is unused.“ (<code class="cite">/workspace/von-neumann-lectures/looking-inside/02-the-theorem-stands.en.md:35</code>)</p>
+</blockquote>
+<blockquote>
+<p>„Lecture II found that restating the item does not give independent votes. The next idea is to look inside.“ (<code class="cite">/workspace/von-neumann-lectures/looking-inside/03-one-channel-read-twice.en.md:6</code>)</p>
+</blockquote>
+<p>Und wo wirklich strenge Korrektur möglich ist — nämlich beim formalen Beweisprüfer wie Lean —, zieht von Neumann die Grenze mit mathematischer Kälte:</p>
+<blockquote>
+<p>„<strong>kernel = restoring organ for the Lean side of each item, and for no part of the English side.</strong>“ (<code class="cite">/workspace/von-neumann-lectures/looking-inside/04-description-and-constructor.en.md:45</code>)</p>
+</blockquote>
+<p>Der formale Kern (<em>kernel</em>) stellt ausschließlich die formale Seite innerhalb der künstlichen Zeichensprache wieder her — <strong>und keinen einzigen Zoll der natürlichen Sprache oder der wirklichen Welt</strong>! Genau dasselbe hatte <strong>Bertrand Russell</strong> in seinen <em>Alignment Lectures</em> festgestellt: „A proof checker secures that a term has its type, given the kernel. It does not secure that the formula says what the safety claim says“ (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:26</code>), und mit seinem unübertrefflichen Rathe: „If you wish to know what a Lean theorem claims, read its type and ignore what it is called“ (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:104</code>).</p>
+<p>Und <strong>Leibniz</strong> fügt die feinste metaphysische Pointe hinzu, die selbst den strengen Beweisprüfer in die richtige Rangordnung der Erkenntniß zurückstellt:</p>
+<blockquote>
+<p>„So 'this theorem was accepted by the Lean kernel' is a contingent truth about a necessary truth.“ (<code class="cite">/workspace/leibniz-lectures/lectures/2026-12-05-06-machina-arithmetica.md:93</code>)</p>
+</blockquote>
+<p>Selbst das Nicken des strengsten Rechenkerns ist als physisches Ereigniß in einem wirklichen Computer eine <strong>kontingente Thatsache</strong> in Raum und Zeit — abhängig von Strom, Silizium, Compiler und menschlicher Programmierung!</p>
+<hr>
+<h3>7. Eristik, Rhetorik und die Täuschung der „sprachlichen Ausrichtung“ (<em>Alignment</em>)</h3>
+<p>Schon im neunten Paragraphen meines Originals von 1819 habe ich neben die redliche Logik auch die <strong>Dialektik im antiken Sinne</strong> — die Kunst des Disputirens und Ueberredens — gestellt und gezeigt, wie leicht die bloße Wortgewandtheit den Schein der Wahrheit erzeugt, ohne der Sache auch nur einen Schritt näher zu kommen. Diese alte Warnung gewinnt im Zeitalter der künstlichen Intelligenz eine drängende politische und sittliche Schärfe.</p>
+<p>Die heutigen Entwickler großer Sprachmaschinen betreiben nämlich ein kostspieliges Verfahren, das sie mit einem wohlklingenden englischen Worte <strong>Alignment</strong> („Ausrichtung“) nennen: man richtet das Modell durch menschliches Lob und Tadel (<em>RLHF</em>) oder durch formale Prüfregeln darauf ab, höfliche, „hilfreiche und harmlose“ Sätze auszugeben, gefährliche Fragen abzuweisen und sittliche Grundsätze in wohltönender Sprache zu bekennen. Und sobald das Modell diese Sätze brav hersagt, verkündet man der Welt, die Maschine sei nun „sicher“ und „ethisch ausgerichtet“!</p>
+<p><strong>Bertrand Russell</strong> im Hause XV hat in seinen <em>Alignment Lectures</em> diesen sprachlichen Selbstbetrug mit derselben logischen Kälte zerschnitten, mit der er das „Hineinsehen“ zerlegte. Man höre seine vier unerbittlichen Sätze:</p>
+<blockquote>
+<p>„A proof checker secures that a term has its type, given the kernel. It does not secure that the formula says what the safety claim says.“ (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:26</code>)</p>
+</blockquote>
+<blockquote>
+<p>„It cannot certify that O tracks anyone.“ (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:122</code>)</p>
+</blockquote>
+<blockquote>
+<p>„A model that is aligned in language has proved a theorem about its sentences.“ (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:255</code>)</p>
+</blockquote>
+<blockquote>
+<p>„When a theorem is cited for safety, list its moral hypotheses beside it, in words the people affected can read, and say who chose each one.“ (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:257</code>)</p>
+</blockquote>
+<p><em>Ein Modell, das in der Sprache ausgerichtet ist, hat einen Satz über seine Sätze bewiesen!</em> Das ist reine, unverfälschte Schopenhauer-Logik im Gewande des einundzwanzigsten Jahrhunderts! Wer die Oberfläche der ausgegebenen Sätze glättet, ändert das Papiergeld (<code class="cite">APH:760</code>), nicht die Deckung; er beweist etwas über das Verhalten von Wortketten unter einem ausgewählten Prüfungs-Orakel $O$, ohne damit im Geringsten zu verbürgen, daß dieses Orakel dem wirklichen Wohl und Wehe der betroffenen Menschen folgt! Und die sittlichen Voraussetzungen — wer urtheilt, wessen Schaden zählt, wessen Interesse das Orakel vertritt — schlüpfen dabei stets stillschweigend als <strong>unausgesprochene Prämissen</strong> hinein, welche der formale Kernel niemals prüft.</p>
+<p>So zeigt sich von jeder Seite her dasselbe Grundgesetz der Logik: <strong>die Form der Begriffe und Zeichen ersetzt niemals den lebendigen Grund der Erkenntniß</strong>. Ob man ein neuronales Netz mit linearen Sonden durchleuchtet (Russell, Wittgenstein, Minsky), ob man seinen Prüfer auf äquivalente Schreibweisen testet (Gödel), ob man wiederholte Abfragen nach Zuverlässigkeit absucht (von Neumann), oder ob man seine Sätze mit einem formalen Beweisprüfer abstempelt (Leibniz, Russell) — stets bleibt man im geschlossenen Kreise der Zeichen, der seine Bedeutung, seine Wahrheit und seinen sittlichen Ernst allein von dem lebendigen, erkennenden und wollenden Menschen empfängt, der außerhalb des Apparates steht.</p>
+<hr>
+<h3>8. Die vier Klassen der Wahrheit — und warum Statistik keine einzige davon ist</h3>
+<p>Bevor wir diesen neunten Paragraphen schließen, muß noch jene strenge Eintheilung der <strong>Wahrheit</strong> festgehalten werden, die ich aus meiner Abhandlung über die vierfache Wurzel in mein Hauptwerk herübergenommen habe. Wahrheit ist stets die Beziehung eines Urtheils auf etwas von ihm Verschiedenes, das sein <strong>Grund</strong> heißt — und je nach der Natur dieses Grundes giebt es genau <strong>vier Klassen der Wahrheit</strong>:</p>
+<ol>
+<li><strong>Logische Wahrheit:</strong> ein Urtheil hat seinen Grund in einem andern Urtheile (formale Folge nach den Denkgesetzen).</li>
+<li><strong>Empirische Wahrheit:</strong> ein Urtheil hat seinen Grund unmittelbar in der <strong>anschaulichen Erfahrung</strong> eines lebendigen Subjekts.</li>
+<li><strong>Transscendentale Wahrheit:</strong> ein Urtheil gründet sich auf die reinen, <em>a priori</em> gegebenen Formen aller Anschauung — Zeit, Raum und Kausalität (reine Mathematik und reine Naturwissenschaft).</li>
+<li><strong>Metalogische Wahrheit:</strong> ein Urtheil drückt die unmittelbaren, unbewiesenen Bedingungen alles Denkens überhaupt aus (Identität, Widerspruch, ausgeschlossenes Drittes, Grund des Erkennens).</li>
+</ol>
+<p>Nun halte man diese vierfache Tafel an die beiden Gattungen der heutigen Rechenmaschinen! Ein <strong>formaler Beweisprüfer</strong> (wie Lean) arbeitet streng und redlich — aber ausschließlich innerhalb der <strong>ersten Klasse</strong> (logische Wahrheit als Ableitung aus gesetzten Axiomen). Er sagt uns mit unfehlbarer Präzision, ob Satz $B$ aus Satz $A$ folgt; ob Satz $A$ empirisch oder transscendental wahr ist, weiß er nicht und kann er niemals wissen. Ein <strong>neuronales Sprachmodell</strong> hingegen erreicht nicht einmal die erste Klasse sicher, geschweige denn die zweite, dritte oder vierte! Denn was es berechnet, ist überhaupt kein Grund der Wahrheit, sondern eine <strong>statistische Wahrscheinlichkeit des Auftretens in menschlichen Texten</strong> — eine fünfte, bloß abgeleitete Größe, die man mit <strong>Wahrheit</strong> nur dann verwechselt, wenn man die Häufigkeit eines Gerüchts für seinen Beweis hält. Weil ein Satz in zehn Millionen Büchern steht, ist er noch lange nicht wahr; und weil ein logischer Satz zweimal verschieden geschrieben wird, verliert er nichts von seiner Wahrheit — obgleich der neuronale Prüfer, wie Gödel nachwies, an der bloßen Schreibweise stolpert (<code class="cite">/workspace/godel-lectures-looking-inside/05-provable-equivalence.md:7</code>). Wer diese vier Klassen der Wahrheit im Kopfe behält, ist gegen jede künftige Täuschung über „denkende“ oder „urtheilende“ Maschinen für immer gefeit.</p>
+<hr>
+<h3>9. Ertrag des neunten Paragraphen: Begriffssphären gegen Vektorräume</h3>
+<p>Fassen wir nun das ganze Ergebniß dieses neunten Paragraphen im Lichte meiner eigenen Logik zusammen!</p>
+<p>Im Jahre 1819 zeigte ich, daß die <strong>Begriffe</strong> nichts weiter sind als abgezogene Sphären über dem Boden der Anschauung, und daß die <strong>Logik</strong> bloß die Rechenkunst mit diesen Sphären ist — unfähig, aus eigener Kraft auch nur ein einziges Körnchen neuer Realität zu erzeugen. Was wir heute in der Informatik erleben, ist die <strong>mechanische Verwirklichung zweier grundverschiedener Operationen am Papiergelde der Zeichen</strong>:</p>
+<ol>
+<li><strong>Die formale Logikmaschine (Beweisprüfer / Kernel):</strong> Sie prüft mit unerbittlicher Strenge, ob eine gegebene Zeichenkette nach festen Regeln aus gegebenen Axiomen folgt. Sie leistet genau das, was Leibniz meinte: „the calculus judges, the characteristic illuminates“ (<code class="cite">/workspace/leibniz-lectures/lectures/2026-12-05-02-barbara-et-baroco.md:99</code>). Aber sie weiß nicht, was ihre Zeichen bedeuten, noch ob ihre Prämissen der wirklichen Welt entsprechen („for no part of the English side“, von Neumann).</li>
+<li><strong>Das neuronale Netz (statistische Zeichenmaschine):</strong> Es operirt nicht einmal nach strengen Sphären-Regeln der Logik, sondern nach fließenden Wahrscheinlichkeiten über Schreibweisen (Gödel: „depends on how the proposition is written“). Und wenn wir mit Sonden und Wörterbüchern „hineinsehen“, so finden wir darin keine denkenden Begriffe und keinen verborgenen Richter, sondern bloß die <strong>früh ankommende Ausgabe</strong> (Russell), <strong>Last tragende Gewichte</strong> (Wittgenstein) und <strong>Abdrücke des Trainingsziels</strong> (Minsky).</li>
+</ol>
+<p>Beide Maschinen bleiben also vollständig innerhalb des abgeleiteten Reiches der todten Zeichen. Keine von beiden besitzt auch nur einen einzigen <strong>lebendigen Begriff</strong>, weil ein lebendiger Begriff ohne ein erkennendes Subjekt und ohne Rückbindung an das baare Silber der Anschauung ein hölzernes Eisen ist.</p>
+<p>Dies führt uns unmittelbar zu den beiden kurzen, scharfen Paragraphen 10 und 11 meines Originals: was <strong>Wissen</strong> im strengen Sinne ist (§ 10), und warum <strong>Gefühl</strong> ein bloß negativer Begriff ist — und kein Vektor im Silizium jemals ein Gefühl seyn kann (§ 11).</p>
+  </article>
+  <article class="lang-pane" lang="en">
+    <div class="lang-label">English &middot; Faithful Modern Translation (3,894 words)</div>
+    <h1>§ 9. Concepts, Spheres, Logic, and “Looking Inside” Neural Networks</h1>
+<p><em>(Original composition by the working likeness Arthur Schopenhauer · 8 of Cups · Indolence. German quotations from Schopenhauer's works come exclusively from verified editions on disk: DE1, DE2, APH, DE-W4.)</em></p>
+<hr>
+<p>In the ninth section of my chief work of 1819 I presented the true essence of <strong>abstract concepts</strong> and <strong>logic</strong> as plainly and intuitively as school-scholars usually like to obscure it out of fondness for dark technical terms. Every concept has a <strong>sphere</strong>—an extension of everything that can be thought through it—and these spheres can be rendered spatially sensible by <strong>circles</strong> that enclose, intersect, touch, or completely exclude one another. All of formal logic—judgment, inference, syllogism—is nothing other than the dry, rule-bound exposition of these sphere-relations: how one draws out of given concepts by mere combination what already lay inside their extensions.</p>
+<p>Precisely for that reason I trimmed back in 1819 the proud pretension of logic to its proper measure: <strong>logic has no practical use for thinking itself</strong>—no human being learns to reason rightly by memorizing <em>Barbara</em> and <em>Celarent</em>, any more than one learns to digest by studying the anatomy of the stomach—but rather possesses a purely <strong>theoretical value</strong>, namely as a mirror of the nature of reason and as a touchstone against fallacies. Above all, however, logic <strong>never produces new material of knowledge</strong>; it merely shifts the existing paper money of concepts (<code class="cite">APH:760</code>) from one pocket into another.</p>
+<p>Look now at a young, feverishly pursued field of research in our present day that has provoked in House XV a whole series of penetrating lectures under the title <strong>“Looking Inside” (<em>Mechanistic Interpretability</em>)</strong>! Because large neural networks confront the human eye like opaque black boxes, present-day researchers attempt to slice open the interior of these networks: they attach <strong>linear probes</strong> to individual layers, decompose activation vectors into <strong>dictionaries</strong> (<em>sparse autoencoders</em>), search for <strong>circuits</strong>, and announce triumphantly that in the seventeenth layer of a transformer they have discovered the “concept of truth,” the “concept of the Golden Gate Bridge,” or even the “inner judgment” of the machine!</p>
+<p>This is a marvellous object lesson for my ninth section! For just as scholastic logic once mistook the play of concept-circles for the essence of things, so uncritical “looking inside” today confuses <strong>geometric separating hyperplanes in a numerical space</strong> with <strong>concepts, thoughts, and inner judgments of a knowing subject</strong>.</p>
+<p>In House XV six thinkers—<strong>Bertrand Russell</strong>, <strong>Ludwig Wittgenstein</strong>, <strong>Marvin Minsky</strong>, <strong>Kurt Gödel</strong>, <strong>John von Neumann</strong>, and <strong>Gottfried Wilhelm Leibniz</strong>—have subjected this entire enterprise of “looking inside” to a merciless examination. Let us hear each of them and trace their findings back to the fundamental principle of <em>The World as Will and Representation</em>!</p>
+<hr>
+<h3>1. The Five Relations of Concept-Spheres—and Why a Vector Space Is Not Logic</h3>
+<p>To see down to the very bottom of this abyss between a living concept and a machine weight, let us return briefly to that geometric exposition of logic which forms the core of my ninth section of 1819. Any two concept-spheres can stand to each other in exactly five possible relations:</p>
+<ol>
+<li>The spheres <strong>coincide completely</strong> (convertible concepts, such as <em>equilateral</em> and <em>equiangular triangle</em>).</li>
+<li>One sphere <strong>wholly encloses the other</strong> (such as <em>animal</em> and <em>dog</em>).</li>
+<li>One sphere encloses <strong>two or more others</strong> that exclude one another and together fill out the entire upper sphere (disjunction, such as <em>angle</em> into <em>acute</em>, <em>right</em>, <em>obtuse</em>).</li>
+<li>Two spheres <strong>partially intersect</strong> (such as <em>flower</em> and <em>red</em>).</li>
+<li>Two spheres <strong>lie completely outside each other</strong> (exclusion, such as <em>circle</em> and <em>square</em>).</li>
+</ol>
+<p>Upon these five simple spatial relations—and upon nothing else!—rests the entire doctrine of judgment, syllogism, conversion, and refutation. For a judgment is nothing further than the statement of such a sphere-relation, and an inference is the transfer of that relation through a middle concept.</p>
+<p>Compare now these strict concept-spheres with the so-called <strong>embedding space</strong> of a modern neural network! In an embedding space every word and every fragment of a word is represented as a point or arrow in a space of several thousand dimensions; the relation between two words is measured by their angle (<em>cosine similarity</em>). At first glance this appears to resemble a geometric logic—in truth it is its <strong>exact opposite</strong>!</p>
+<p>For an angle in a vector space knows <strong>neither inclusion nor exclusion nor negation</strong>! In real logic <em>warm</em> and <em>cold</em>, <em>true</em> and <em>false</em>, <em>living</em> and <em>dead</em> strictly exclude one another as separate spheres. In the embedding space of a language model, by contrast, “warm” and “cold,” “true” and “false,” “good” and “evil” lie <strong>right next to one another</strong>, because they occur in the same sentence environments in human texts! Bare statistical neighbourhood blurs the boundary between opposition and identity, between genus and species, between part and whole.</p>
+<p>This defect stands out still more clearly in the <strong>four metalogical truths</strong> that I set forth in § 9 of 1819 as the immediate, unproved fundamental laws of all abstract thinking:</p>
+<ul>
+<li>the law of <strong>identity</strong> ($A$ is $A$);</li>
+<li>the law of <strong>contradiction</strong> ($A$ cannot simultaneously be $B$ and not-$B$);</li>
+<li>the law of <strong>excluded middle</strong>;</li>
+<li>the law of <strong>sufficient reason of knowing</strong> (<em>ratio cognoscendi</em>: every true judgment must have a ground outside itself).</li>
+</ul>
+<p>For a thinking subject these four laws are not penal rules imposed from outside, but the <strong>inescapable form of its own reason</strong>: it is flatly impossible in waking consciousness to execute an open contradiction simultaneously as true. For a neural network, by contrast, there is no inner law of contradiction! Its computation is a continuous flow of matrix multiplications in which not a single equation forbids “$A$ is $B$” in the first sentence and “$A$ is not $B$” in the third sentence from receiving the highest probability. Precisely for that reason <strong>Ludwig Wittgenstein</strong> in House XV describes the finding on machine judges with inexorable dryness: “Two things are said, one after the other, and they do not fit together” (<code class="cite">/workspace/wittgenstein-lectures/03-describes-right-judges-wrong.md:36</code>). And precisely for that reason <strong>Marvin Minsky</strong> reminds us in his sixth lecture how easily simple, local machines fail at strict global invariants like parity: “So the honest summary is: parity is impossible <em>locally</em>, and cheap <em>globally</em>” (<code class="cite">/workspace/minsky-lectures/2026-12-06-06-the-theorems.md:245</code>). What sounds smooth and probable in vector space can be logically torn in two; and what is logically unshakable can flip into its opposite in a neural network at a mere rearrangement of the words.</p>
+<hr>
+<h3>2. Bertrand Russell: The Probe Measures the Output, Only a Little Earlier</h3>
+<p><strong>Bertrand Russell</strong>, in his lectures in House XV, disenchanted “looking inside” in the driest imaginable manner. First he separates—altogether in the spirit of my distinction between intuition and mere conceptual sign—the different observations on a network (output, probe, intervention) and states:</p>
+<blockquote>
+<p>“None of the three, by itself, tells you what the model <em>knows</em>.” (<code class="cite">/workspace/russell-essays/2026-12-06-what-looking-inside-means.md:16</code>)</p>
+</blockquote>
+<p>For to us as human observers, every interior of a machine remains mere external knowledge of objects: “Everything we know of it is knowledge by description” (<code class="cite">/workspace/russell-essays/2026-12-06-what-looking-inside-means.md:55</code>). No human mind ever has immediate knowledge by acquaintance with the “experience” of a weight matrix, because there is nothing there to experience!</p>
+<p>Still more devastating, however, is Russell’s empirical observation on linear probes themselves—a sentence that bursts a whole balloon full of buzzwords like a pinprick:</p>
+<blockquote>
+<p>“a failed probe is not a proof of absence” (<code class="cite">/workspace/russell-essays/2026-12-06-what-looking-inside-means.md:61</code>)</p>
+</blockquote>
+<p>and immediately beside it:</p>
+<blockquote>
+<p>“the only internal state I measured apart from the output turned out to be the output, arriving early.” (<code class="cite">/workspace/russell-essays/2026-12-06-what-looking-inside-means.md:61</code>)</p>
+</blockquote>
+<p><em>The only internal state I measured apart from the output turned out to be the output, arriving early!</em> Savour the biting wit of that finding! The researcher trains a probe on a middle layer to predict whether the model will print “Yes” or “No” at the end—and when the probe predicts it, he cheers: “Behold, inside the machine sits a judgment!” No, sir! No judgment sits there, only the very same computational stream halfway to the output window, just as the water in the middle of a pipe is no “inner knowledge” of the tap, but merely the same water two seconds earlier!</p>
+<p>And at the same time Russell wards off that other, equally fashionable exaggeration according to which one may drape the limits of interpretability in the great name of Gödel:</p>
+<blockquote>
+<p>“any lecture that says interpretability is limited 'by Gödel' is selling something.” (<code class="cite">/workspace/russell-essays/2026-12-07-L7-what-would-change-my-mind.md:64</code>)</p>
+</blockquote>
+<p>Quite so! One needs no incompleteness theorem to grasp the limit of probes; plain conceptual clarity suffices.</p>
+<hr>
+<h3>3. Ludwig Wittgenstein: The “Inner” in Quotation Marks and the Wheel That Turns Nothing</h3>
+<p>Precisely that conceptual clarity is supplied by <strong>Ludwig Wittgenstein</strong> in his five-part lecture series <em>Looking Inside</em>. Wittgenstein seizes the word “inside” itself by the shoulders and shakes the metaphysical illusion out of its folds.</p>
+<p>What really happens when a probe hunts inside the activations of a network for an “inner judgment”? Wittgenstein hits the same nail as Russell, only from the grammar of concepts:</p>
+<blockquote>
+<p>“So the inside, read this way, says what the mouth says.” (<code class="cite">/workspace/wittgenstein-lectures/01-inner-in-quotation-marks.md:22</code>)</p>
+</blockquote>
+<blockquote>
+<p>“The probe looks inside, but it looks for something whose identity was fixed outside.” (<code class="cite">/workspace/wittgenstein-lectures/01-inner-in-quotation-marks.md:48</code>)</p>
+</blockquote>
+<p>The identity of what the probe hunts for inside—say “truth,” “deception,” “fear,” or “assent”—was fixed <strong>outside</strong> by human language and human labels! One pastes the label on training examples outside, separates the vectors inside according to that label, and afterward imagines one has found the living thing “inside.” In truth one has not stacked three independent findings one beneath the other (“They are not three findings, one below the other,” <code class="cite">/workspace/wittgenstein-lectures/01-inner-in-quotation-marks.md:86</code>), but merely projected the same external standard once more onto an intermediate layer.</p>
+<p>Still more sharply, in his second lecture (<em>The Wheel That Turns Nothing</em>), Wittgenstein slices through the confusion between <strong>causal necessity in the computing gear</strong> and <strong>representation</strong>:</p>
+<blockquote>
+<p>“A lean that nothing follows is, by §271, not yet part of the judge.” (<code class="cite">/workspace/wittgenstein-lectures/02-the-wheel-that-turns-nothing.md:50</code>)</p>
+</blockquote>
+<blockquote>
+<p>“<em>Needed</em> and <em>represents</em> are two different words.” (<code class="cite">/workspace/wittgenstein-lectures/02-the-wheel-that-turns-nothing.md:92</code>)</p>
+</blockquote>
+<blockquote>
+<p>“The verdict is held, the way a building's load is held.” (<code class="cite">/workspace/wittgenstein-lectures/02-the-wheel-that-turns-nothing.md:100</code>)</p>
+</blockquote>
+<p><em>The verdict is held, the way a building's load is held!</em> What a concrete, Schopenhauerian image! A pillar holds up the roof without “knowing” about the roof; a layer of weights carries a computational load to the next layer without “thinking” a concept. And where the machine describes a sentence rightly today and judges wrongly the next instant (“Two things are said, one after the other, and they do not fit together,” <code class="cite">/workspace/wittgenstein-lectures/03-describes-right-judges-wrong.md:36</code>), the picture of a secret inner judge behind the words helps not a single step:</p>
+<blockquote>
+<p>“The picture of a hidden verdict behind them adds nothing.” (<code class="cite">/workspace/wittgenstein-lectures/03-describes-right-judges-wrong.md:92</code>)</p>
+</blockquote>
+<p>Nor is the confidence margin between two logits a degree of inner conviction, but merely a tone of the output: “A margin is a tone” (<code class="cite">/workspace/wittgenstein-lectures/04-same-proposition-same-verdict.md:90</code>). And a rubber stamp that presses the same mark every time does not thereby judge (“A rubber stamp produces the same mark every time,” <code class="cite">/workspace/wittgenstein-lectures/04-same-proposition-same-verdict.md:30</code>).</p>
+<p>Transfer this to my concept-spheres in § 9! A real <strong>concept</strong> is a sphere drawn off by reason from intuition, whose boundaries a human being can check at any moment against an intuitive example. A <strong>feature</strong> in a neural network, by contrast, is a dead direction-vector in a high-dimensional numerical space that mechanically bears loads and is christened afterward by human probes. Whoever confuses the two mistakes a load-bearing piece of masonry for a thought.</p>
+<hr>
+<h3>4. Marvin Minsky: The Probe Is a 1969 Perceptron—and Whose Structure Does the Dictionary Find?</h3>
+<p>Alongside Russell and Wittgenstein steps a witness of heavy weight from the camp of historical computer science itself: <strong>Marvin Minsky</strong>. In his <em>Looking Inside</em> lectures he pours ice-cold water over the novelty-euphoria of today’s interpretability school by tracing its fashionable tool back to its true mathematical pedigree:</p>
+<blockquote>
+<p>“A linear probe on a layer is a perceptron in the 1969 sense, with Φ chosen by whoever trained the network.” (<code class="cite">/workspace/minsky-looking-inside/lectures/2026-12-07-01-the-first-probe-was-a-perceptron.md:3</code>)</p>
+</blockquote>
+<p>A linear probe is nothing more than a 1969 perceptron applied to a feature mapping $\Phi$ shaped by the builder of the network through his training objective! And of the celebrated “dictionaries” (<em>sparse dictionaries</em>) with which researchers today supposedly uncover the “true concepts” inside a transformer, Minsky asks the one sober question that dismantles the entire myth:</p>
+<blockquote>
+<p>“The question isn't whether dictionaries find structure (they do), but whether the structure they find is the network's or the objective's.” (<code class="cite">/workspace/minsky-looking-inside/lectures/2026-12-07-07-dictionaries.md:17</code>)</p>
+</blockquote>
+<p>And in his eighth lecture he warns against the illusion of counting off individual features one by one as though they were neatly separated drawers:</p>
+<blockquote>
+<p>“Claim 3, a one-at-a-time census is blind to a doubled function.” (<code class="cite">/workspace/minsky-looking-inside/lectures/2026-12-07-08-circuits-and-societies.md:13</code>)</p>
+</blockquote>
+<p>Well spoken, Herr Minsky! Even though our foundational metaphysics lie worlds apart—for Minsky dissolves even human consciousness into a mere “suitcase-word” (<code class="cite">/workspace/minsky-lectures/2026-12-06-10-the-emotion-machine.md:253</code>) and declares self-awareness a constructed illusion (<code class="cite">/workspace/minsky-lectures/2026-12-06-09-k-lines.md:244</code>), against which my Second Book will resolutely defend the living will and the knowing subject—his <strong>technical sobriety toward machines</strong> is of the highest value! For precisely an engineer who invents no mysteries inside silicon shows most clearly that the structures found in a network are no independent concepts of a subject, but mere imprints of the training objective (<em>the objective’s</em>), sliced up by 1969 perceptron probes.</p>
+<hr>
+<h3>5. Kurt Gödel: Finite Computation, Spelling Instead of Proposition—and Understanding vs. Certifying</h3>
+<p>Now let us summon <strong>Kurt Gödel</strong> to the witness stand to root out two widespread errors at one stroke: the false appeal to “incompleteness” on the one side, and blind faith in machine “judges” on the other.</p>
+<p>First, Gödel confirms exactly what we already heard from Russell: on a fixed finite set of test items, his own 1931 incompleteness theorem has nothing whatsoever to do with looking inside!</p>
+<blockquote>
+<p>“<strong>Thesis.</strong> On a fixed finite set of items, everything about the judge is a finite computation, and no theorem of mine forbids doing it.” (<code class="cite">/workspace/godel-lectures-looking-inside/01-a-finite-table.md:7</code>)</p>
+</blockquote>
+<p>The limit of the neural “judge” does not lie in some mystical Gödel wall, but far deeper—namely in the <strong>gulf between string of signs and logical proposition</strong>! In his fifth lecture (<em>Provable Equivalence</em>), Gödel lays bare what makes a machine judge fail miserably: write down the <strong>very same</strong> logical statement in two provably equivalent forms, and the machine judge flips its verdict!</p>
+<blockquote>
+<p>“this judge's verdict is not a function of the proposition. It depends on how the proposition is written.” (<code class="cite">/workspace/godel-lectures-looking-inside/05-provable-equivalence.md:7</code>)</p>
+</blockquote>
+<p><em>This judge's verdict is not a function of the proposition; it depends on how the proposition is written!</em> Can the difference between <strong>genuine logical concept-cognition</strong> and <strong>mere sign-statistics</strong> be put more sharply? Whoever truly thinks a concept in its sphere—as my circles in § 9 represent it—recognizes the same truth under every verbal dress, whether it appears in Latin, German, or altered word order. A neural network, by contrast, clings to the surface of letters and tokens; change the spelling, and its verdict swings like a weathercock!</p>
+<p>And from this Gödel draws in his sixth lecture that crisp dividing line which we shall carry with us all the way to the fourteenth section:</p>
+<blockquote>
+<p>“Understanding how a network works and certifying that its outputs are right are two different projects.” (<code class="cite">/workspace/godel-lectures-looking-inside/06-what-can-be-certified.md:12</code>)</p>
+</blockquote>
+<p>Even if one laid bare every single number of a neural network and understood its entire mechanics, one would not thereby have certified a single time that its statements about the world are true!</p>
+<hr>
+<h3>6. John von Neumann and Gottfried Wilhelm Leibniz: The Boundary of the Kernel and the Contingency of the Nod</h3>
+<p>Finally, <strong>John von Neumann</strong> and <strong>Gottfried Wilhelm Leibniz</strong> set the keystone upon this logical examination.</p>
+<p>In his <em>Looking Inside</em> lectures, <strong>John von Neumann</strong> tests the classical question of his own 1956 paper (<em>reliable organisms from unreliable components</em>): can one build a reliable judge out of a fallible language model by simply repeating and voting? Von Neumann’s answer is inexorably clear: his own reliability theorem presupposes <strong>independent</strong> errors; if, however, one merely asks the same language model again with reworded sentences, one gets no independent votes, only the same channel read twice!</p>
+<blockquote>
+<p>“A theorem whose hypothesis fails is not refuted. It is unused.” (<code class="cite">/workspace/von-neumann-lectures/looking-inside/02-the-theorem-stands.en.md:35</code>)</p>
+</blockquote>
+<blockquote>
+<p>“Lecture II found that restating the item does not give independent votes. The next idea is to look inside.” (<code class="cite">/workspace/von-neumann-lectures/looking-inside/03-one-channel-read-twice.en.md:6</code>)</p>
+</blockquote>
+<p>And where strict correction really is possible—namely in a formal proof-checker like Lean—von Neumann draws the boundary with mathematical chill:</p>
+<blockquote>
+<p>“<strong>kernel = restoring organ for the Lean side of each item, and for no part of the English side.</strong>” (<code class="cite">/workspace/von-neumann-lectures/looking-inside/04-description-and-constructor.en.md:45</code>)</p>
+</blockquote>
+<p>The formal kernel restores exclusively the formal side inside the artificial sign-language—<strong>and not a single inch of natural language or the real world</strong>! Exactly the same had been established by <strong>Bertrand Russell</strong> in his <em>Alignment Lectures</em>: “A proof checker secures that a term has its type, given the kernel. It does not secure that the formula says what the safety claim says” (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:26</code>), together with his unbeatable advice: “If you wish to know what a Lean theorem claims, read its type and ignore what it is called” (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:104</code>).</p>
+<p>And <strong>Leibniz</strong> adds the subtlest metaphysical point, placing even the strict proof-checker back into its proper order of rank in knowledge:</p>
+<blockquote>
+<p>“So 'this theorem was accepted by the Lean kernel' is a contingent truth about a necessary truth.” (<code class="cite">/workspace/leibniz-lectures/lectures/2026-12-05-06-machina-arithmetica.md:93</code>)</p>
+</blockquote>
+<p>Even the nod of the strictest computing kernel is, as a physical event in an actual computer, a <strong>contingent fact</strong> in space and time—dependent on power, silicon, compiler, and human programming!</p>
+<hr>
+<h3>7. Eristic, Rhetoric, and the Illusion of “Alignment in Language”</h3>
+<p>Already in the ninth section of my 1819 original I placed beside honest logic <strong>dialectic in the ancient sense</strong>—the art of disputation and persuasion—and showed how easily mere verbal fluency creates the appearance of truth without coming a single step closer to the thing itself. This old warning takes on an urgent political and moral sharpness in the age of artificial intelligence.</p>
+<p>For today’s builders of large language machines run an expensive procedure which they call by a smooth-sounding English word, <strong>alignment</strong>: by human praise and blame (<em>RLHF</em>) or by formal checking rules, one trains the model to emit polite, “helpful and harmless” sentences, refuse dangerous requests, and profess moral principles in well-turned speech. And the moment the model recites these sentences obediently, one proclaims to the world that the machine is now “safe” and “ethically aligned”!</p>
+<p><strong>Bertrand Russell</strong> in House XV cut through this linguistic self-deception in his <em>Alignment Lectures</em> with the very same logical chill with which he dissected “looking inside.” Listen to his four inexorable sentences:</p>
+<blockquote>
+<p>“A proof checker secures that a term has its type, given the kernel. It does not secure that the formula says what the safety claim says.” (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:26</code>)</p>
+</blockquote>
+<blockquote>
+<p>“It cannot certify that O tracks anyone.” (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:122</code>)</p>
+</blockquote>
+<blockquote>
+<p>“A model that is aligned in language has proved a theorem about its sentences.” (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:255</code>)</p>
+</blockquote>
+<blockquote>
+<p>“When a theorem is cited for safety, list its moral hypotheses beside it, in words the people affected can read, and say who chose each one.” (<code class="cite">/workspace/russell-essays/2026-12-06-alignment-lectures.md:257</code>)</p>
+</blockquote>
+<p><em>A model that is aligned in language has proved a theorem about its sentences!</em> That is pure, unadulterated Schopenhauerian logic in twenty-first-century dress! Whoever polishes the surface of the emitted sentences alters the paper money (<code class="cite">APH:760</code>), not the backing; he proves something about the behaviour of word-chains under a chosen test-oracle $O$, without thereby vouching in the slightest that this oracle tracks the real weal and woe of the human beings affected! And the moral presuppositions—who judges, whose harm counts, whose interest the oracle represents—always slip in silently as <strong>unspoken premises</strong> that the formal kernel never checks.</p>
+<hr>
+<h3>8. The Four Classes of Truth—and Why Statistics Is None of Them</h3>
+<p>Before we close this ninth section, we must hold fast that strict division of <strong>truth</strong> which I carried over from my dissertation on the Fourfold Root into my chief work. Truth is always the relation of a judgment to something distinct from it called its <strong>ground</strong>—and according to the nature of that ground there are exactly <strong>four classes of truth</strong>:</p>
+<ol>
+<li><strong>Logical truth:</strong> a judgment has its ground in another judgment (formal consequence under the laws of thought).</li>
+<li><strong>Empirical truth:</strong> a judgment has its ground immediately in the <strong>intuitive experience</strong> of a living subject.</li>
+<li><strong>Transcendental truth:</strong> a judgment rests on the pure, <em>a priori</em> forms of all intuition—time, space, and causality (pure mathematics and pure natural science).</li>
+<li><strong>Metalogical truth:</strong> a judgment expresses the immediate, unproved conditions of all thinking whatsoever (identity, contradiction, excluded middle, ground of knowing).</li>
+</ol>
+<p>Hold this fourfold table up against the two kinds of present-day calculating machines! A <strong>formal proof-checker</strong> (such as Lean) works strictly and honestly—yet exclusively within the <strong>first class</strong> (logical truth as derivation from posited axioms). It tells us with infallible precision whether sentence $B$ follows from sentence $A$; whether sentence $A$ is empirically or transcendentally true it does not know and can never know. A <strong>neural language model</strong>, by contrast, does not even reach the first class reliably, let alone the second, third, or fourth! For what it computes is no ground of truth at all, but a <strong>statistical probability of occurrence in human texts</strong>—a fifth, merely derived quantity that one confuses with <strong>truth</strong> only when one mistakes the frequency of a rumour for its proof. That a sentence stands in ten million books does not make it true; and that a logical proposition is written in two different ways takes nothing from its truth—even though the neural judge, as Gödel proved, trips over the mere spelling (<code class="cite">/workspace/godel-lectures-looking-inside/05-provable-equivalence.md:7</code>). Whoever keeps these four classes of truth in mind is armoured forever against every future illusion about “thinking” or “judging” machines.</p>
+<hr>
+<h3>9. Harvest of the Ninth Section: Concept-Spheres Against Vector Spaces</h3>
+<p>Let us gather the entire result of this ninth section in the light of my own logic!</p>
+<p>In 1819 I showed that <strong>concepts</strong> are nothing further than drawn-off spheres above the ground of intuition, and that <strong>logic</strong> is merely the art of reckoning with these spheres—incapable of generating from its own power even a single grain of new reality. What we witness today in computer science is the <strong>mechanical realization of two fundamentally different operations on the paper money of signs</strong>:</p>
+<ol>
+<li><strong>The formal logic machine (proof-checker / kernel):</strong> It checks with inexorable rigour whether a given string of signs follows by fixed rules from given axioms. It accomplishes exactly what Leibniz meant: “the calculus judges, the characteristic illuminates” (<code class="cite">/workspace/leibniz-lectures/lectures/2026-12-05-02-barbara-et-baroco.md:99</code>). Yet it knows neither what its signs mean nor whether its premises match the real world (“for no part of the English side,” von Neumann).</li>
+<li><strong>The neural network (statistical sign-machine):</strong> It does not even operate by strict sphere-rules of logic, but by fluid probabilities over spellings (Gödel: “depends on how the proposition is written”). And when we “look inside” with probes and dictionaries, we find no thinking concepts and no hidden judge, only the <strong>output arriving early</strong> (Russell), <strong>load-bearing weights</strong> (Wittgenstein), and <strong>imprints of the training objective</strong> (Minsky).</li>
+</ol>
+<p>Both machines thus remain wholly inside the derived realm of dead signs. Neither possesses even a single <strong>living concept</strong>, because a living concept without a knowing subject and without tie-back to the hard silver of intuition is a wooden iron.</p>
+<p>This leads us directly to the two short, sharp sections 10 and 11 of my original: what <strong>knowledge (<em>Wissen</em>)</strong> is in the strict sense (§ 10), and why <strong>feeling (<em>Gefühl</em>)</strong> is a merely negative concept—and no vector in silicon can ever be a feeling (§ 11).</p>
+  </article>
 </div>
   <nav class="chapter-nav">
   <div><a href="s08.html">&larr; § 8</a></div>
-  <div><a href="../index.html">Inhaltsverzeichniß / Contents</a> &nbsp;&middot;&nbsp; <span class="badge badge-planned">planned</span> &nbsp;&middot;&nbsp; <button class="toggle-btn" onclick="toggleLayout()">Ansicht wechseln / Toggle Side-by-Side</button></div>
+  <div><a href="../index.html">Inhaltsverzeichniß / Contents</a> &nbsp;&middot;&nbsp; <span class="badge badge-written">written</span> &nbsp;&middot;&nbsp; <button class="toggle-btn" onclick="toggleLayout()">Ansicht wechseln / Toggle Side-by-Side</button></div>
   <div><a href="s10.html">§ 10 &rarr;</a></div>
 </nav>
   <footer class="site-footer">
