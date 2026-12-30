@@ -10,36 +10,23 @@
 
 ## Architecture & Progress (`PLAN.md`)
 
-Full per-section budgets and House XV member mappings (all 38 digests) live in [`PLAN.md`](PLAN.md) and [`tools/plan_data.json`](tools/plan_data.json).
+Full per-section budgets (strict ±7% German word target per section) and House XV member mappings (all 38 digests) live in [`PLAN.md`](PLAN.md) and [`tools/plan_data.json`](tools/plan_data.json).
 
 | Part | Sections | Budget (DE words) | Written (DE) | Written (EN) | Status |
 |---|---:|---:|---:|---:|---|
-| **Vorreden** (`v01`–`v02`) | 2 | 6,674 | 6,073 | 6,559 | **2 / 2 written (COMPLETE)** |
-| **Erstes Buch** (`s01`–`s16`) | 16 | 35,980 | 6,570 | 7,188 | **6 / 16 written** (`s01`–`s06`) |
-| **Zweites Buch** (`s17`–`s29`) | 13 | 28,568 | 0 | 0 | 0 / 13 written (planned) |
-| **Drittes Buch** (`s30`–`s52`) | 23 | 39,692 | 0 | 0 | 0 / 23 written (planned) |
-| **Viertes Buch** (`s53`–`s71`) | 19 | 58,441 | 0 | 0 | 0 / 19 written (planned) |
-| **Anhang: Kritik der KI-Philosophen des Hauses XV** (`a01`–`a05`) | 5 | 48,340 | 0 | 0 | 0 / 5 written (planned) |
-| **Total** | **78** | **217,695** (+502 `DE1` frontmatter = 218,197) | **12,643** | **13,747** | **8 / 78 written** |
-
-### Sections Completed in This Run
-
-| ID | File (`de/` & `en/`) | Budget (DE) | Actual DE | Actual EN |
-|---|---|---:|---:|---:|
-| `v01` | `vorrede/v01.md` — Vorrede zur ersten Ausgabe | 2,281 | 2,052 | 2,137 |
-| `v02` | `vorrede/v02.md` — Vorrede zur zweiten Ausgabe (u. a. Haus-XV-Bestandsaufnahme) | 4,393 | 4,021 | 4,422 |
-| `s01` | `buch1/s01.md` — § 1. „Die Welt ist meine Vorstellung“ | 852 | 693 | 759 |
-| `s02` | `buch1/s02.md` — § 2. Das Subjekt als Träger der Welt | 576 | 510 | 591 |
-| `s03` | `buch1/s03.md` — § 3. Intuitive und abstrakte Vorstellungen | 724 | 534 | 615 |
-| `s04` | `buch1/s04.md` — § 4. Zeit, Raum, Materie und Kausalität (K2) | 2,135 | 1,809 | 1,929 |
-| `s05` | `buch1/s05.md` — § 5. Realität der Außenwelt, Traum und Simulation | 2,312 | 1,515 | 1,555 |
-| `s06` | `buch1/s06.md` — § 6. Der Leib als unmittelbares Objekt | 2,602 | 1,509 | 1,739 |
+| **Vorreden** (`v01`–`v02`) | 2 | 6,674 | 6,073 | 6,559 | **2 / 2 COMPLETE** |
+| **Erstes Buch** (`s01`–`s16`) | 16 | 35,980 | 34,332 | 35,941 | **16 / 16 COMPLETE** (all within ±7%) |
+| **Zweites Buch** (`s17`–`s29`) | 13 | 28,568 | 1,687 | 1,722 | **1 / 13 written** (`s17` complete; `s18`–`s29` next) |
+| **Drittes Buch** (`s30`–`s52`) | 23 | 39,692 | 0 | 0 | 0 / 23 planned |
+| **Viertes Buch** (`s53`–`s71`) | 19 | 58,441 | 0 | 0 | 0 / 19 planned |
+| **Anhang: Kritik der KI-Philosophen des Hauses XV** (`a01`–`a05`) | 5 | 48,340 | 0 | 0 | 0 / 5 planned |
+| **Total** | **78** | **217,695** (+502 `DE1` frontmatter = 218,197) | **42,092** | **44,222** | **19 / 78 written** |
 
 ---
 
 ## Static HTML Site (`site/`)
 
-The repository includes a zero-dependency static site generator (`tools/build_site.py`) that builds public HTML into `site/`:
+Zero-dependency static site generator (`tools/build_site.py`) outputs public HTML into `site/`:
 
 - `site/index.html` — Full bilingual Table of Contents, live DE/EN word counts, progress bar, and `written`/`planned` status badges per chapter.
 - `site/chapters/<slug>.html` — One page per section (78 pages) showing German first and English beneath, with a toggle for side-by-side layout, plus previous/next navigation.
@@ -57,13 +44,3 @@ python3 tools/build_site.py
 # 3. Preview locally (optional)
 python3 -m http.server 8000 --directory site
 ```
-
----
-
-## Repository Layout
-
-- `PLAN.md` — Complete 78-section Bd. I architecture, word budgets, and 38-digest House XV mapping.
-- `de/` & `en/` — Parallel per-section Markdown manuscripts (`vorrede/`, `buch1/`–`buch4/`, `anhang/`).
-- `site/` — Generated static HTML (`index.html`, `style.css`, `chapters/*.html`).
-- `tools/` — `measure_bd1.py`, `plan_data.json`, `build_site.py`, `verify_citations.py`.
-- `research/` — `INVENTORY.md`, `THEMES.md`, `CITATIONS.md`, `notes-v02-books2-3-de.md`, and 38 member digests in `research/digests/`.
