@@ -16,11 +16,11 @@ Full per-section budgets (strict ±7% German word target per section) and House 
 |---|---:|---:|---:|---:|---|
 | **Vorreden** (`v01`–`v02`) | 2 | 6,674 | 6,073 | 6,559 | **2 / 2 COMPLETE** |
 | **Erstes Buch** (`s01`–`s16`) | 16 | 35,980 | 34,332 | 35,941 | **16 / 16 COMPLETE** (all within ±7%) |
-| **Zweites Buch** (`s17`–`s29`) | 13 | 28,568 | 1,687 | 1,722 | **1 / 13 written** (`s17` complete; `s18`–`s29` next) |
+| **Zweites Buch** (`s17`–`s29`) | 13 | 28,568 | 1,717 | 1,758 | **1 / 13 written** (`s17` complete; `s18`–`s29` next) |
 | **Drittes Buch** (`s30`–`s52`) | 23 | 39,692 | 0 | 0 | 0 / 23 planned |
 | **Viertes Buch** (`s53`–`s71`) | 19 | 58,441 | 0 | 0 | 0 / 19 planned |
 | **Anhang: Kritik der KI-Philosophen des Hauses XV** (`a01`–`a05`) | 5 | 48,340 | 0 | 0 | 0 / 5 planned |
-| **Total** | **78** | **217,695** (+502 `DE1` frontmatter = 218,197) | **42,092** | **44,222** | **19 / 78 written** |
+| **Total** | **78** | **217,695** (+502 `DE1` frontmatter = 218,197) | **42,122** | **44,258** | **19 / 78 written** |
 
 ---
 
